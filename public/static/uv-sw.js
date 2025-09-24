@@ -1,4 +1,4 @@
-importScripts("/static/uv/uv.sw.js");
+importScripts("/pages/petezah/rizz.sw.js");
 
 const sw = new UVServiceWorker();
 

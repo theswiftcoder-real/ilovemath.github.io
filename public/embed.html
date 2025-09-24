@@ -182,7 +182,7 @@
       }
     </style>
     <script src="/baremux/index.js"></script>
-    <script src="/scram/scramjet.all.js"></script>
+    <script src="/scram/scramall.js"></script>
     <script src="/config.js"></script>
   </head>
 
@@ -226,9 +226,9 @@
       const { ScramjetController } = $scramjetLoadController();
       const scramjet = new ScramjetController({
         files: {
-          wasm: "/scram/scramjet.wasm.wasm",
-          all: "/scram/scramjet.all.js",
-          sync: "/scram/scramjet.sync.js"
+          wasm: "/scram/scram.wasm",
+          all: "/scram/scramall.js",
+          sync: "/scram/scramsync.js"
         },
       });
 

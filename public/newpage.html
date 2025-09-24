@@ -303,10 +303,10 @@
                 try {
                     if (typeof url === 'string') {
                         const u = new URL(url, location.origin);
-                        if (u.pathname === '/scramjet.all.js') return '/scram/scramjet.all.js';
+                        if (u.pathname === '/scramall.js') return '/scram/scramall.js';
                     }
                 } catch (e) {}
-                if (url === '/scramjet.all.js') return '/scram/scramjet.all.js';
+                if (url === '/scramall.js') return '/scram/scramall.js';
                 return url;
             };
 
@@ -328,7 +328,7 @@
             };
         })();
     </script>
-    <script src="/scram/scramjet.all.js"></script>
+    <script src="/scram/scramall.js"></script>
     <script src="config.js"></script>
     <script>
         const phrases = [
@@ -365,9 +365,9 @@
         const scramjet = new ScramjetController({
             prefix: "/scramjet/",
             files: {
-                wasm: "/scram/scramjet.wasm.wasm",
-                all: "/scram/scramjet.all.js",
-                sync: "/scram/scramjet.sync.js",
+                wasm: "/scram/scram.wasm",
+                all: "/scram/scramall.js",
+                sync: "/scram/scramsync.js",
             },
         });
         scramjet.init();

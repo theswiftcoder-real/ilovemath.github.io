@@ -29,6 +29,7 @@
     "node-fetch": "^3.3.2"
   },
   "devDependencies": {
-    "node": "^22.19.0"
+    "node": "^22.19.0",
+    "pnpm": "^10.6.0"
   }
 }

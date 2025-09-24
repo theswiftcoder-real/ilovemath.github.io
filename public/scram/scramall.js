@@ -4116,9 +4116,9 @@ class ScramjetController extends EventTarget {
                 tempunusedid: "$scramjet$tempunused"
             },
             files: {
-                wasm: "/scramjet.wasm.wasm",
+                wasm: "/scram.wasm",
                 all: "/scramjet.all.js",
-                sync: "/scramjet.sync.js"
+                sync: "/scramsync.js"
             },
             flags: {
                 serviceworkers: false,

@@ -1,14 +1,10 @@
-
-// This file overwrites the stock UV config.js
-
 self.__uv$config = {
-  prefix: "/petezah/petezah/",
-  bare: "/bare/",
-  encodeUrl: Ultraviolet.codec.xor.encode,
-  decodeUrl: Ultraviolet.codec.xor.decode,
-  handler: "/petezah/handler.js",
-  client: "/petezah/client.js",
-  bundle: "/petezah/bundle.js",
-  config: "/petezah/config.js",
-  sw: "/petezah/rizz.sw.js",
+	prefix: "/petezah/petezah/",
+	encodeUrl: Ultraviolet.codec.xor.encode,
+	decodeUrl: Ultraviolet.codec.xor.decode,
+	handler: "pages/petezah/handler.js",
+	client: "pages/petezah/client.js",
+	bundle: "./bundle.js",
+	config: "/pages/petezah/config.js",
+	sw: "/pages/petezah/rizz.sw.js",
 };
